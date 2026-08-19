@@ -1,45 +1,49 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilo.css">
-    <title>assistente de recomendacoes </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo.css">
+  <title>assistente de recomendacoes </title>
 </head>
+
 <body>
   <header class="topo">
     <h1>CINE<span>ia</span></h1>
     <p>assistente de recomendacoes netflix </p>
   </header>
-<!--area de configuracao da api-->
-<section class="config" ></section>
-<h2>1. configure sua conexao com azure</h2>
+  <!--area de configuracao da api-->
+  <section class="config">
+  <h2>1. configure sua conexao com azure</h2>
 
-<label for="endpoint">endpoint do recurso </label>
-<input type="text" id="endpoint" placeholder="https://seu recurso.openai.azure.com">
+  <label for="endpoint">endpoint do recurso </label>
+  <input type="text" id="endpoint" placeholder="https://seu recurso.openai.azure.com">
 
-<label for="deployment">nome do deployment</label>
-<input type="text" id="deploymente" placeholder="gpt-5">
-<label for="apikey"> chave da api</label>
-<input type="password" id="apikey" placeholder="cole sua chave aqui">
-<button id="btnsalvar">salvar configuracao</button>
-<span id="statusconfig"></span>
+  <label for="deployment">nome do deployment</label>
+  <input type="text" id="deploymente" placeholder="gpt-5">
+  <label for="apikey"> chave da api</label>
+  <input type="password" id="apikey" placeholder="cole sua chave aqui">
+  <button id="btnsalvar">salvar configuracao</button>
+  <span id="statusconfig"></span>
 
-</section>
+  </section>
   <!--area do chat-->
   <section class="chat">
     <h2>2. converse com assistente</h2>
     <div id="mensagens" class="mensagens">
-        <div class="msg bot">
-            ola sou o cineai.
-            me conta o que voce ja assistiu e gostou, ou o clima que voce quer hoje 
-            (acao,comedia suspensa...) que eu te indico algo para ver 
-        </div>
+      <div class="msg bot">
+        ola sou o cineai.
+        me conta o que voce ja assistiu e gostou, ou o clima que voce quer hoje
+        (acao,comedia suspensa...) que eu te indico algo para ver
+      </div>
     </div>
-    <form id="formchat" class="from-chat">
-      <input type="text" id="campomenssagem" placeholder="ex:quero algo parecido com stranger things" autocomplete="off">
+    <form id="formchat" class="form-chat">
+      <input type="text" id="campomenssagem" placeholder="ex:quero algo parecido com stranger things"
+        autocomplete="off">
       <button type="submit">enviar</button>
-      </form>
+    </form>
   </section>
 </body>
+
 </html>

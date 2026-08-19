@@ -1,45 +1,48 @@
 /*configuracoes iniciais*/
-:root{
+:root {
     --preto: #141414;
-    --preto-claro :#1f1f1f;
-    --vermelho:#e50914;
-    --branco:#ffffffff;
-    --cinza:#b3b3b3;
+    --preto-claro: #1f1f1f;
+    --vermelho: #e50914;
+    --branco: #ffffffff;
+    --cinza: #b3b3b3;
 }
 
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background-color: var(--preto);
     color: var(--branco);
-    fonte-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     padding-bottom: 40px;
 }
 
 /*topo*/
-.topo{
+.topo {
     text-align: center;
     padding: 40px 20px 20px
 }
-.topo h1
-    fonte-size:2.5rem;
+
+.topo h1 {
+    font-size: 2.5rem;
     letter-spacing: 2px;
     margin: 0;
-    color: var(--vermelho); 
-{
-    .topo h1 span{
-        color: var (--branco);
-
-    }
-    .topo p{
-        color:var(--cinza);
-        margin-top: 8px;
-    }
+    color: var(--vermelho);
 }
+
+.topo h1 span {
+    color: var(--branco);
+
+}
+
+.topo p {
+    color: var(--cinza);
+    margin-top: 8px;
+}
+
 
 /*secoes (config e chat)*/
 section{
@@ -49,6 +52,7 @@ section{
     padding: 20px 25px;
     border-radius: 8px;
 }
+
 section h2{
     font-size: 1.1rem;
     margin: 0;
@@ -66,7 +70,8 @@ section h2{
     margin-top: 12px;
     margin-bottom: 4px;
 }
-.config input{
+
+.config input {
     width: 100%;
     padding: 10px;
     border-radius: 4px;
@@ -75,7 +80,7 @@ section h2{
     color: var(--branco);
 }
 
-.config button{
+.config button {
     margin-top: 16px;
     background: var(--vermelho);
     color: var(--vermelho);
@@ -86,7 +91,83 @@ section h2{
     font-weight: bold;
 }
 
-.config button:hover{
-    background:#f6121d;
+.config button:hover {
+    background: #f6121d;
 }
 
+/*Chat*/
+
+.mensagens {
+
+
+    display: flex;
+
+    /*organiza em colunas*/
+    flex-direction: column;
+
+    /*espacamento*/
+    gap: 12px;
+
+    /*altura maxima de pixels*/
+    max-width: 400px;
+
+    /*controla a altura automaticamente*/
+    overflow-y: auto;
+
+    padding: 10px 0;
+}
+
+.msg {
+    padding: 12px 14px;
+
+    /*arredonda os cantos*/
+    border-radius: 6px;
+
+    /*espacamento entre a linha dos textos*/
+    line-height: 1.5;
+
+    /*largura do elemento PAI*/
+    max-width: 85%;
+
+    /*tamanho da fonte*/
+    font-size: 0.95rem;
+}
+
+.msg.bot {
+    background-color: #333;
+    align-self: flex-start;
+}
+
+.msg.user {
+    background-color: var(--vermelho);
+    align-self: flex-end;
+}
+
+.form-chat {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.form-chat input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    background: #333;
+    color: var(--branco);
+}
+
+.form-chat button {
+    background: var(--branco);
+    color: var(--branco);
+    border: none;
+    padding: 0 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-chat button:hover {
+    background: #f6121d;
+}
